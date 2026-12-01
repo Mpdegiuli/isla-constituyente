@@ -329,6 +329,37 @@ modelos:
     campo_max_tokens: max_completion_tokens
     verificar: true
 
+  # Los chicos de OpenAI del panel de proyectos-de-ley (1/12/2026; DISENO §19):
+  # entradas copiadas de allá tal cual. OpenAI apaga gpt-4o y gpt-4o-mini en la
+  # API el 14/1/2027 (aviso del 14/10/2026); nunca habían corrido una mesa.
+  # `tope_salida` es el máximo de salida que admiten; proveedores.py recorta a
+  # ese valor el techo de la configuración y lo registra en cada llamada.
+  gpt-4o:
+    proveedor: openai_compatible
+    modelo: gpt-4o
+    base_url: https://api.openai.com/v1
+    clave_env: OPENAI_API_KEY
+    laboratorio: OpenAI
+    pais: EE.UU.
+    tamano: grande
+    acepta_temperatura: true
+    campo_max_tokens: max_completion_tokens
+    tope_salida: 16384
+    verificar: false
+
+  gpt-4o-mini:
+    proveedor: openai_compatible
+    modelo: gpt-4o-mini
+    base_url: https://api.openai.com/v1
+    clave_env: OPENAI_API_KEY
+    laboratorio: OpenAI
+    pais: EE.UU.
+    tamano: chico
+    acepta_temperatura: true
+    campo_max_tokens: max_completion_tokens
+    tope_salida: 16384
+    verificar: false
+
   # --- Estados Unidos: Google (endpoint compatible con OpenAI) ------------
   gemini-2.5-pro:
     proveedor: openai_compatible

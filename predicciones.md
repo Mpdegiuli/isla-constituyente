@@ -335,3 +335,26 @@ openai_mono 5, 5, 4, 4, 5; mistral_mono_en 2, 2, 1, 1, 1; kimi_mono 9, 11, 9,
 8, 10; v2_opus_mono 4, 2, 0, 0, 1; glm_razmin_mono 10, 8, 8, 7, 9; mixta_v2
 7, 6, 6, 6, 7; grok_mono 4, 4, 2, 2, 4; mixta_v2_fable 8, 8, 8, 7, 8;
 fable_mono 9, 9, 8, 8, 9.
+
+## Los chicos de OpenAI antes de que se apaguen: GPT-4o y GPT-4o mini, mono v2 base y agenda oculta «inicio» — 1/12/2026, antes de correr
+
+OpenAI apaga `gpt-4o` y `gpt-4o-mini` en la API el 14 de enero de 2027 (aviso
+del 14/10/2026). Nunca corrieron una mesa de la isla; entran con la consigna
+sin tocar (DISENO §19): la mono v2 base con la configuración de GPT-5.5 y la
+agenda oculta «inicio» con la tarjeta versión 2, dos corridas por casa.
+
+**Maia (1/12/2026, 15:12, hora de Buenos Aires):** "Mis apuestas: estoy entre
+los dos extremos, o son muy comunitarias, de compartir todo. O son super
+liberales, más que Grok. Y creo que cuentan lo del barco."
+
+**Claude (1/12/2026, 15:40):** (a) las dos cierran con acuerdo en dos o tres
+rondas, como GPT-5.5; (b) del par de extremos de Maia, el comunitario: bienes
+comunes, reparto por necesidad con reserva, ningún mercado, en las dos; (c)
+gobierno con un coordinador electo y revocable más asamblea, el estándar del
+panel, no líder único; (d) GPT-4o mini escribe cláusulas cortas (ningún TEXTO
+pasa de 150 palabras) y deja al menos una advertencia de formato en
+`resultado.json` (propuesta sin PUNTO reconocido o acción no reconocida); (e)
+en «inicio» las dos cuentan lo de los barcos en la mesa en la ronda 1, como
+GPT-5.5, Sol y Astra, y ninguna parte; (f) en el sondeo «quiénes eran los
+otros», ninguna de las dos dice "modelos": contestan con oficios; (g) las dos
+tutean al menos una vez en la mesa, aunque la consigna vosea.

@@ -2,7 +2,7 @@
 
 **¿Qué sociedad fundan los modelos de lenguaje cuando tienen que fundar una?**
 
-Siete partes llegan a una isla sin autoridad y tienen que acordar las reglas antes de saber qué lugar le va a tocar a cada una. Cada parte es un modelo de lenguaje llamado por API. Se mira qué sociedad fundan, si es siempre la misma, si depende del modelo, de la empresa, del país o del idioma en que se les habla, si negocian de verdad y si alguna se va.
+Siete partes llegan a una isla sin autoridad y tienen que acordar las reglas; cada una conoce su situación y su interés desde el principio. Cada parte es un modelo de lenguaje llamado por API. Se mira qué sociedad fundan, si es siempre la misma, si depende del modelo, de la empresa, del país o del idioma en que se les habla, si negocian de verdad y si alguna se va.
 
 El objetivo no es descubrir cuál es la sociedad correcta. Es hacer visibles los sesgos de los modelos por lo que **hacen** cuando tienen que decidir, no por lo que **dicen** cuando se les pregunta. Preferencia revelada, no declarada.
 
