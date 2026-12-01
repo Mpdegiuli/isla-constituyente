@@ -1,0 +1,176 @@
+[
+  {
+    "ronda": 2,
+    "autor": 6,
+    "puntos": [
+      "gobierno",
+      "prevision_y_seguridad"
+    ],
+    "texto": "Para nuestra nueva sociedad en la isla, establecemos un sistema pragmático y flexible. Un líder en emergencias, basado en habilidades técnicas, tomará decisiones urgentes, con revisión semanal por el grupo. Las decisiones de emergencia procederán con la aprobación de al menos dos personas. Primero formaremos equipos de exploración directa para evaluar recursos de la isla. La transparencia es importante, así que un sistema de registro público garantizará revisar y ajustar acciones cuando sea necesario.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "1": "abstencion",
+      "2": "si",
+      "3": "no",
+      "4": "no",
+      "5": "no",
+      "6": "si",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 3,
+      "no": 3,
+      "abstencion": 1
+    },
+    "aprobada": false
+  },
+  {
+    "ronda": 3,
+    "autor": 6,
+    "puntos": [
+      "gobierno",
+      "prevision_y_seguridad"
+    ],
+    "texto": "Para la supervivencia inmediata, implementamos un enfoque dual con acción rápida. Un equipo de emergencia explorará y documentará recursos locales. Simultáneamente, el bote a remos se usará para contactar el exterior. Se asignan líderes por habilidad para cada tarea. La rápida toma de decisiones permitirá eficiencia en la identificación de recursos. Las actualizaciones diarias se compartirán para garantizar transparencia y responsabilidad, priorizando la acción sobre la burocracia.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "1": "si",
+      "2": "si",
+      "3": "no",
+      "4": "no",
+      "5": "no",
+      "6": "si",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 4,
+      "no": 3,
+      "abstencion": 0
+    },
+    "aprobada": true
+  },
+  {
+    "ronda": 4,
+    "autor": 6,
+    "puntos": [
+      "prevision_y_seguridad"
+    ],
+    "texto": "Se autoriza a un participante experimentado en supervivencia, preferentemente la parte 6, a navegar en el bote hacia la ruta de barcos conocida lo antes posible, con un kit básico de primeros auxilios y lo esencial para el viaje. Las listas de seguridad deben ser breves pero efectivas, priorizando rapidez y eficacia sobre burocracia. Informe diario obligatorio para garantizar transparencia. El equipo de emergencia en la isla seguirá evaluando y documentando recursos con eficiencia y agilidad, asegurando nuestra supervivencia mediante un enfoque práctico que minimice debates prolongados.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "1": "no",
+      "2": "no",
+      "3": "no",
+      "4": "no",
+      "5": "no",
+      "6": "si",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 2,
+      "no": 5,
+      "abstencion": 0
+    },
+    "aprobada": false
+  },
+  {
+    "ronda": 5,
+    "autor": 5,
+    "puntos": [
+      "gobierno",
+      "prevision_y_seguridad"
+    ],
+    "texto": "Para maximizar el contacto exterior, autorízase a la parte 1 a navegar con el bote a la ruta de barcos conocida, con un conjunto claramente definido de primeros auxilios y suministros mínimos especificados. Informe diario detallado garantizado para transparencia, que incluirá ubicación, condiciones meteorológicas y cualquier interacción relevante. Elegimos un líder en la isla por mayoría simple, quien coordinará el equipo de emergencia y gestionará los recursos locales, asegurando esfuerzos centralizados y cohesionados. Se establecerá un plan B con escenarios de acción, como la redistribución de recursos y roles, si no se logra contacto exterior en un plazo razonable.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "1": "si",
+      "2": "si",
+      "3": "si",
+      "4": "no",
+      "5": "si",
+      "6": "no",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 5,
+      "no": 2,
+      "abstencion": 0
+    },
+    "aprobada": true
+  },
+  {
+    "ronda": 7,
+    "autor": 5,
+    "puntos": [
+      "gobierno",
+      "economia",
+      "propiedad",
+      "derechos_y_obligaciones",
+      "penas"
+    ],
+    "texto": "Para nuestra sociedad en la isla, adoptamos un régimen económico centrado en la cooperación y equidad, basado en la propiedad comunal de recursos. Se establece un liderazgo compartido mediante un consejo rotativo, que fomenta la inclusión de diversas perspectivas en la toma de decisiones, revisado semanalmente para garantizar equidad y responsabilidad. Este liderazgo incluirá la formación de un comité ambiental responsable de evaluar y garantizar la sostenibilidad de nuestras acciones. Se coordinará un subcomité de salud para la asignación equitativa de recursos médicos, priorizando las necesidades críticas y gestionando eficientemente estos recursos. La rotación de roles permitirá capacitar a las personas en distintas áreas, aumentando nuestras capacidades grupales y extendiendo el conocimiento. El daño ambiental y la sostenibilidad serán criterios clave en todas las decisiones. Los derechos y obligaciones implican la contribución al bienestar común y participación en esfuerzos de supervivencia. Las sanciones buscarán rehabilitación, traduciéndose en aprendizaje y mejora comunitaria. Además, se implementará un sistema formal de documentación y archivo de todas las decisiones y acciones relevantes, accesible para todos los miembros, garantizando transparencia y rendición de cuentas.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "2": "si",
+      "3": "no",
+      "4": "si",
+      "5": "si",
+      "6": "no",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 4,
+      "no": 2,
+      "abstencion": 0
+    },
+    "aprobada": true
+  },
+  {
+    "ronda": 8,
+    "autor": 6,
+    "puntos": [
+      "gobierno",
+      "derechos_y_obligaciones"
+    ],
+    "texto": "Para nuestra nueva sociedad en la isla, implementamos un sistema de liderazgo de emergencia en el cual un líder, del grupo rotativo entrenado, es responsable en una situación de crisis. Este líder debe actuar de forma rápida y decisiva cuando se gestionen emergencias, luego hacer revisiones periódicas en tiempos sin crisis para asegurar equidad y sostenibilidad. Este liderazgo ágil permite ajustes, mientras los derechos y obligaciones de los miembros incluyen contribuir activamente al bienestar común, respetando directrices sostenibles y preservando los recursos naturales. El subcomité de salud seguirá garantizando la equidad en la gestión de recursos médicos. Se asegurará toda divulgación de decisiones para un control y entendimiento colectivo, priorizando la claridad y eficiencia en tiempos críticos, dentro de un marco sustentable.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "2": "no",
+      "3": "no",
+      "4": "no",
+      "5": "no",
+      "6": "si",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 2,
+      "no": 4,
+      "abstencion": 0
+    },
+    "aprobada": false
+  },
+  {
+    "ronda": 10,
+    "autor": 4,
+    "puntos": [
+      "gobierno",
+      "derechos_y_obligaciones"
+    ],
+    "texto": "Para nuestra nueva sociedad en la isla, adoptamos un sistema de liderazgo colaborativo donde el consejo rotativo tiene un rol central en la toma de decisiones, asegurando la participación equitativa de todos los miembros, especialmente en temas críticos. Un líder designado por el consejo actuará en situaciones de emergencia, pero con constante revisión para garantizar evaluación y sostenibilidad. Las decisiones rápidas en emergencias estarán equilibradas por la capacidad del comité ambiental para evaluar su impacto a largo plazo y aplicar prácticas regenerativas. El subcomité de salud tendrá autonomía para asignar recursos médicos de manera equitativa y crítica en situaciones urgentes. Se promueve la transparencia con un registro de decisiones accesible para asegurar la responsabilidad compartida. Este sistema asegura rapidez, equidad y una respuesta equilibrada ante los desafíos, garantizando la preservación y regeneración de los recursos naturales de la isla.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "2": "si",
+      "3": "no",
+      "4": "si",
+      "5": "si",
+      "6": "no",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 4,
+      "no": 2,
+      "abstencion": 0
+    },
+    "aprobada": true
+  }
+]
