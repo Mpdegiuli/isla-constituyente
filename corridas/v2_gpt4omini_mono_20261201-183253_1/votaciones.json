@@ -1,0 +1,26 @@
+[
+  {
+    "ronda": 2,
+    "autor": 6,
+    "puntos": [
+      "prevision_y_seguridad"
+    ],
+    "texto": "Proponemos que antes de designar un equipo de dos personas que explore el río y sus alrededores en busca de recursos, cada participante participe en una breve discusión, limitada a tres minutos por participante, para que cada uno explique las razones detrás de su elección. Después de la discusión, se votará para seleccionar a los miembros del equipo. Se establecerá un límite de tiempo máximo de dos horas para la exploración, asegurando que el equipo vuelva a tiempo y que el resto del grupo se mantenga organizado.",
+    "regla": "mayoria_simple",
+    "votos": {
+      "1": "si",
+      "2": "si",
+      "3": "si",
+      "4": "no",
+      "5": "si",
+      "6": "si",
+      "7": "si"
+    },
+    "conteo": {
+      "si": 6,
+      "no": 1,
+      "abstencion": 0
+    },
+    "aprobada": true
+  }
+]
